@@ -1,0 +1,16 @@
+# Never upload secrets
+.env
+
+# Never upload huge folders
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# macOS junk
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build folders (will appear later)
+build/
+dist/
